@@ -1,0 +1,110 @@
+C51 COMPILER V9.50a   LCD1                                                                 01/05/2016 12:44:34 PAGE 1   
+
+
+C51 COMPILER V9.50a, COMPILATION OF MODULE LCD1
+OBJECT MODULE PLACED IN .\New folder (4)\LCD1.obj
+COMPILER INVOKED BY: C:\Keil\C51\BIN\C51.EXE LCD1\LCD1.c BROWSE DEBUG OBJECTEXTEND PRINT(.\LCD1.lst) TABS(2) OBJECT(.\Ne
+                    -w folder (4)\LCD1.obj)
+
+line level    source
+
+   1          #include<REG51.H>
+   2          sbit rs=P2^5;
+   3          sbit rw=P2^6;
+   4          sbit en=P2^7;
+   5          void delay(unsigned int temp);
+   6          void main(void)
+   7          { 
+   8   1        int i;
+   9   1        P2=0x00;
+  10   1        P3=0x00;
+  11   1        //while(1)
+  12   1        //{
+  13   1        //======
+  14   1        P3=0x38;
+  15   1        rs=0;
+  16   1        rw=0;
+  17   1        en=1;
+  18   1        delay(10);
+  19   1        en=0;
+  20   1        //======
+  21   1        P3=0x0e;
+  22   1        rs=0;
+  23   1        rw=0;
+  24   1        en=1;
+  25   1        delay(10);
+  26   1        en=0;
+  27   1        //======
+  28   1        P3=0x87;
+  29   1        rs=0;
+  30   1        rw=0;
+  31   1        en=1;
+  32   1        delay(10);
+  33   1        en=0;
+  34   1        //======
+  35   1        P3='L';
+  36   1        rs=1;
+  37   1        rw=0;
+  38   1        en=1;
+  39   1        delay(10);
+  40   1        en=0;
+  41   1        //=======
+  42   1        P3='L';
+  43   1        rs=1;
+  44   1        rw=0;
+  45   1        en=1;
+  46   1        delay(10);
+  47   1        en=0;
+  48   1        //=======
+  49   1        P3='L';
+  50   1        rs=1;
+  51   1        rw=0;
+  52   1        en=1;
+  53   1        delay(10);
+  54   1        en=0;
+C51 COMPILER V9.50a   LCD1                                                                 01/05/2016 12:44:34 PAGE 2   
+
+  55   1        //=======
+  56   1        P3='L';
+  57   1        rs=1;
+  58   1        rw=0;
+  59   1        en=1;
+  60   1        delay(10);
+  61   1        en=0;
+  62   1        
+  63   1        //for(i=0;i<=20;i++)
+  64   1        //{
+  65   1        //========
+  66   1        delay(1000);
+  67   1        //=======
+  68   1        P3=0x18;
+  69   1        rs=0;
+  70   1        rw=0;
+  71   1        en=1;
+  72   1        delay(10);
+  73   1        en=0;
+  74   1        //=======
+  75   1        //}
+  76   1      //}
+  77   1      }
+*** WARNING C280 IN LINE 8 OF LCD1\LCD1.c: 'i': unreferenced local variable
+  78          void delay(unsigned int temp)
+  79          {
+  80   1        int i,j;
+  81   1        for(i=0;i<temp;i++)
+  82   1        for(j=0;j<120;j++);
+  83   1      } 
+
+
+MODULE INFORMATION:   STATIC OVERLAYABLE
+   CODE SIZE        =    119    ----
+   CONSTANT SIZE    =   ----    ----
+   XDATA SIZE       =   ----    ----
+   PDATA SIZE       =   ----    ----
+   DATA SIZE        =   ----       2
+   IDATA SIZE       =   ----    ----
+   BIT SIZE         =   ----    ----
+END OF MODULE INFORMATION.
+
+
+C51 COMPILATION COMPLETE.  1 WARNING(S),  0 ERROR(S)

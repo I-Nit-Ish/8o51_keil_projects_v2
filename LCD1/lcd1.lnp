@@ -1,0 +1,3 @@
+".\LCD1\LCD2.obj" 
+TO ".\LCD1\lcd1" 
+PRINT(".\lcd1.m51")

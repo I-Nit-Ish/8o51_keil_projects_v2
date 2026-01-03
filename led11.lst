@@ -1,0 +1,59 @@
+C51 COMPILER V9.50a   LED11                                                                12/31/2015 12:44:30 PAGE 1   
+
+
+C51 COMPILER V9.50a, COMPILATION OF MODULE LED11
+OBJECT MODULE PLACED IN .\New folder (4)\led11.obj
+COMPILER INVOKED BY: C:\Keil\C51\BIN\C51.EXE New folder (4)\led11.c BROWSE DEBUG OBJECTEXTEND PRINT(.\led11.lst) TABS(2)
+                    - OBJECT(.\New folder (4)\led11.obj)
+
+line level    source
+
+   1          #include<REGX51.H>
+   2          void delay(unsigned int);
+   3          unsigned int i,j;
+   4          unsigned int z;
+   5          void main()
+   6          {
+   7   1        while(1)
+   8   1        {
+   9   2          //z=0;
+  10   2          for(i=1;i<=16;i=i*2)
+  11   2          {
+  12   3          //for(j=1;j<=8/i;j=j*2)
+  13   3            //{
+  14   3              P2=i/2;
+  15   3              delay(50000);
+  16   3            //P2=z|i;
+  17   3            }
+  18   2            
+  19   2            //z=z+i;
+  20   2            for(j=16; j>=1; j=j/2)
+  21   2            {
+  22   3              P2=j/2;
+  23   3              delay(50000);
+  24   3              //P2=z|j;
+  25   3            }
+  26   2            //z=z+j;
+  27   2          }
+  28   1        }
+  29          //}
+  30          void delay(unsigned int counter)
+  31          {
+  32   1        while(counter--);
+  33   1      }
+  34          
+  35            
+
+
+MODULE INFORMATION:   STATIC OVERLAYABLE
+   CODE SIZE        =     95    ----
+   CONSTANT SIZE    =   ----    ----
+   XDATA SIZE       =   ----    ----
+   PDATA SIZE       =   ----    ----
+   DATA SIZE        =      6    ----
+   IDATA SIZE       =   ----    ----
+   BIT SIZE         =   ----    ----
+END OF MODULE INFORMATION.
+
+
+C51 COMPILATION COMPLETE.  0 WARNING(S),  0 ERROR(S)

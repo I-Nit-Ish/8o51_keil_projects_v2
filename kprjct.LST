@@ -1,0 +1,43 @@
+C51 COMPILER V9.50a   KPRJCT                                                               03/02/2016 01:03:20 PAGE 1   
+
+
+C51 COMPILER V9.50a, COMPILATION OF MODULE KPRJCT
+OBJECT MODULE PLACED IN kprjct.OBJ
+COMPILER INVOKED BY: C:\Keil\C51\BIN\C51.EXE kprjct.c BROWSE TABS(2)
+
+line level    source
+
+   1          #include<REGX51.H>
+   2          void delay(unsigned int);
+   3          unsigned int i,j;
+   4          unsigned int z;
+   5          void main()
+   6          {
+   7   1        while(1)
+   8   1        {
+   9   2          P1=0x00;
+  10   2          for(i=1;i<=8;i=i*2)
+  11   2          { 
+  12   3              P2=i;
+  13   3              delay(20000);
+  14   3          }
+  15   2        }
+  16   1      }
+  17          void delay(unsigned int counter)
+  18          {
+  19   1        while(counter--);
+  20   1      }
+
+
+MODULE INFORMATION:   STATIC OVERLAYABLE
+   CODE SIZE        =     53    ----
+   CONSTANT SIZE    =   ----    ----
+   XDATA SIZE       =   ----    ----
+   PDATA SIZE       =   ----    ----
+   DATA SIZE        =      6    ----
+   IDATA SIZE       =   ----    ----
+   BIT SIZE         =   ----    ----
+END OF MODULE INFORMATION.
+
+
+C51 COMPILATION COMPLETE.  0 WARNING(S),  0 ERROR(S)

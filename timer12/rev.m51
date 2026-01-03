@@ -1,0 +1,150 @@
+BL51 BANKED LINKER/LOCATER V6.22                                                        01/09/2016  15:09:17  PAGE 1
+
+
+BL51 BANKED LINKER/LOCATER V6.22, INVOKED BY:
+C:\KEIL\C51\BIN\BL51.EXE ..\rev.obj TO ..\rev PRINT (.\rev.m51)
+
+
+MEMORY MODEL: SMALL
+
+
+INPUT MODULES INCLUDED:
+  ..\rev.obj (REV)
+  C:\KEIL\C51\LIB\C51S.LIB (?C_STARTUP)
+
+
+LINK MAP OF MODULE:  ..\rev (REV)
+
+
+            TYPE    BASE      LENGTH    RELOCATION   SEGMENT NAME
+            -----------------------------------------------------
+
+            * * * * * * *   D A T A   M E M O R Y   * * * * * * *
+            REG     0000H     0008H     ABSOLUTE     "REG BANK 0"
+            DATA    0008H     0002H     UNIT         _DATA_GROUP_
+            IDATA   000AH     0001H     UNIT         ?STACK
+
+            * * * * * * *   C O D E   M E M O R Y   * * * * * * *
+            CODE    0000H     0003H     ABSOLUTE     
+                    0003H     07FDH                  *** GAP ***
+            CODE    0800H     003FH     UNIT         ?PR?MAIN?REV
+            CODE    083FH     002AH     UNIT         ?PR?_DELAY?REV
+            CODE    0869H     000CH     UNIT         ?C_C51STARTUP
+
+
+
+OVERLAY MAP OF MODULE:   ..\rev (REV)
+
+
+SEGMENT                          DATA_GROUP 
+  +--> CALLED SEGMENT          START    LENGTH
+----------------------------------------------
+?C_C51STARTUP                  -----    -----
+  +--> ?PR?MAIN?REV
+
+?PR?MAIN?REV                   0008H    0002H
+  +--> ?PR?_DELAY?REV
+
+
+
+SYMBOL TABLE OF MODULE:  ..\rev (REV)
+
+  VALUE           TYPE          NAME
+  ----------------------------------
+
+  -------         MODULE        REV
+  C:0000H         SYMBOL        _ICE_DUMMY_
+  D:0090H         PUBLIC        P1
+  D:00B0H         PUBLIC        P3
+  C:0849H         PUBLIC        _delay
+  B:0098H.0       PUBLIC        RI
+  C:0800H         PUBLIC        main
+BL51 BANKED LINKER/LOCATER V6.22                                                      01/09/2016  15:09:17  PAGE 2
+
+
+  D:0099H         PUBLIC        SBUF
+  D:0098H         PUBLIC        SCON
+  D:0089H         PUBLIC        TMOD
+  D:008DH         PUBLIC        TH1
+  B:00B0H.2       PUBLIC        en
+  B:0088H.6       PUBLIC        TR1
+  B:00B0H.4       PUBLIC        rs
+  B:00B0H.3       PUBLIC        rw
+  -------         PROC          MAIN
+  -------         DO            
+  D:0008H         SYMBOL        i
+  D:0009H         SYMBOL        a
+  -------         ENDDO         
+  C:0800H         LINE#         11
+  C:0800H         LINE#         12
+  C:0800H         LINE#         14
+  C:0803H         LINE#         15
+  C:0803H         LINE#         16
+  C:0803H         LINE#         17
+  C:0803H         LINE#         18
+  C:0806H         LINE#         19
+  C:0808H         LINE#         20
+  C:080BH         LINE#         21
+  C:080BH         LINE#         22
+  C:080BH         LINE#         23
+  C:080BH         LINE#         24
+  C:080EH         LINE#         25
+  C:0810H         LINE#         26
+  C:0813H         LINE#         27
+  C:0813H         LINE#         28
+  C:0813H         LINE#         29
+  C:0813H         LINE#         30
+  C:0816H         LINE#         31
+  C:0818H         LINE#         32
+  C:081BH         LINE#         33
+  C:081BH         LINE#         34
+  C:081BH         LINE#         35
+  C:081BH         LINE#         36
+  C:081EH         LINE#         37
+  C:0820H         LINE#         40
+  C:0823H         LINE#         41
+  C:0826H         LINE#         42
+  C:0829H         LINE#         43
+  C:082BH         LINE#         45
+  C:082BH         LINE#         46
+  C:082BH         LINE#         47
+  C:082EH         LINE#         48
+  C:082EH         LINE#         50
+  C:0831H         LINE#         51
+  C:0833H         LINE#         53
+  C:0836H         LINE#         54
+  C:0838H         LINE#         55
+  C:0838H         LINE#         56
+  C:0838H         LINE#         57
+  C:083BH         LINE#         58
+  C:083DH         LINE#         59
+  -------         ENDPROC       MAIN
+BL51 BANKED LINKER/LOCATER V6.22                                                      01/09/2016  15:09:17  PAGE 3
+
+
+  C:083FH         SYMBOL        L?0016
+  C:0841H         SYMBOL        L?0017
+  -------         PROC          L?0015
+  -------         ENDPROC       L?0015
+  C:083FH         SYMBOL        L?0016
+  C:0841H         SYMBOL        L?0017
+  -------         PROC          _DELAY
+  D:0006H         SYMBOL        j
+  -------         DO            
+  D:0004H         SYMBOL        i
+  D:0002H         SYMBOL        k
+  -------         ENDDO         
+  C:0849H         LINE#         61
+  C:0849H         LINE#         62
+  C:0849H         LINE#         64
+  C:0853H         LINE#         65
+  C:0868H         LINE#         66
+  -------         ENDPROC       _DELAY
+  -------         ENDMOD        REV
+
+******************************************************************************
+* RESTRICTED VERSION WITH 0800H BYTE CODE SIZE LIMIT; USED: 0069H BYTE ( 5%) *
+******************************************************************************
+
+Program Size: data=11.0 xdata=0 code=120
+LINK/LOCATE RUN COMPLETE.  0 WARNING(S),  0 ERROR(S)

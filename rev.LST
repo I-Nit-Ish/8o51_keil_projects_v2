@@ -1,0 +1,92 @@
+C51 COMPILER V9.50a   REV                                                                  01/09/2016 15:09:16 PAGE 1   
+
+
+C51 COMPILER V9.50a, COMPILATION OF MODULE REV
+OBJECT MODULE PLACED IN ..\rev.obj
+COMPILER INVOKED BY: C:\Keil\C51\BIN\C51.EXE ..\rev.c BROWSE DEBUG OBJECTEXTEND TABS(2) OBJECT(..\rev.obj)
+
+line level    source
+
+   1          //serial reception and printing on the LCD
+   2          
+   3          #include <REG51.H>
+   4          #include <intrins.h>
+   5          
+   6           void delay(unsigned int);
+   7           sbit en=P3^2;
+   8          sbit rw=P3^3;
+   9          sbit rs=P3^4;
+  10           
+  11           void main()
+  12          {
+  13   1        char i,a;
+  14   1        P1=0x38;  //for 7X5 matrix
+  15   1        rs=0;   //for command
+  16   1        rw=0;    // for write
+  17   1        en=1;
+  18   1        delay(20);
+  19   1        en=0;
+  20   1        P1=0x01;   // for clear the screen
+  21   1        rs=0;   //for command
+  22   1        rw=0;    // for write
+  23   1        en=1;
+  24   1        delay(20);
+  25   1        en=0;
+  26   1        P1=0x80;   //next line
+  27   1        rs=0;   //for command
+  28   1        rw=0;    // for write
+  29   1        en=1;
+  30   1        delay(20);
+  31   1        en=0;
+  32   1        P1=0x0c;   //curser on and blink
+  33   1        rs=0;   //for command
+  34   1        rw=0;    // for write
+  35   1        en=1;
+  36   1        delay(20);
+  37   1        en=0;
+  38   1        
+  39   1      
+  40   1      TMOD=0x20;
+  41   1        SCON=0x50;
+  42   1        TH1=0xFD; 
+  43   1        TR1=1;
+  44   1        
+  45   1      while(1)
+  46   1      {
+  47   2      while(!RI)
+  48   2        {};
+  49   2            
+  50   2      a=SBUF;
+  51   2      RI=0;   
+  52   2      
+  53   2      P1=a;  
+  54   2        rs=1;   //for data
+  55   2        rw=0;    // for write
+C51 COMPILER V9.50a   REV                                                                  01/09/2016 15:09:16 PAGE 2   
+
+  56   2        en=1;
+  57   2        delay(20);
+  58   2        en=0;   
+  59   2        }
+  60   1      } 
+*** WARNING C280 IN LINE 13 OF ..\rev.c: 'i': unreferenced local variable
+  61          void delay(unsigned int j)
+  62          {
+  63   1          unsigned int i,k;
+  64   1        for(i=0;i<j;i++)
+  65   1        for(k=0;k<120;k++);
+  66   1      }
+
+
+MODULE INFORMATION:   STATIC OVERLAYABLE
+   CODE SIZE        =    105    ----
+   CONSTANT SIZE    =   ----    ----
+   XDATA SIZE       =   ----    ----
+   PDATA SIZE       =   ----    ----
+   DATA SIZE        =   ----       2
+   IDATA SIZE       =   ----    ----
+   BIT SIZE         =   ----    ----
+END OF MODULE INFORMATION.
+
+
+C51 COMPILATION COMPLETE.  1 WARNING(S),  0 ERROR(S)

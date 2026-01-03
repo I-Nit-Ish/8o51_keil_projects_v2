@@ -1,0 +1,3 @@
+".\New folder (4)\LCD2.obj" 
+TO ".\New folder (4)\lcd1" 
+PRINT(".\lcd1.m51")

@@ -1,0 +1,99 @@
+BL51 BANKED LINKER/LOCATER V6.22                                                        01/07/2016  16:31:32  PAGE 1
+
+
+BL51 BANKED LINKER/LOCATER V6.22, INVOKED BY:
+C:\KEIL\C51\BIN\BL51.EXE ..\intrpt2.obj TO ..\intrpt PRINT (.\intrpt.m51)
+
+
+MEMORY MODEL: SMALL
+
+
+INPUT MODULES INCLUDED:
+  ..\intrpt2.obj (INTRPT2)
+  C:\KEIL\C51\LIB\C51S.LIB (?C_STARTUP)
+  C:\KEIL\C51\LIB\C51S.LIB (?C_INIT)
+
+
+LINK MAP OF MODULE:  ..\intrpt (INTRPT2)
+
+
+            TYPE    BASE      LENGTH    RELOCATION   SEGMENT NAME
+            -----------------------------------------------------
+
+            * * * * * * *   D A T A   M E M O R Y   * * * * * * *
+            REG     0000H     0008H     ABSOLUTE     "REG BANK 0"
+            DATA    0008H     000DH     UNIT         ?DT?INTRPT2
+            IDATA   0015H     0001H     UNIT         ?STACK
+
+            * * * * * * *   C O D E   M E M O R Y   * * * * * * *
+            CODE    0000H     0003H     ABSOLUTE     
+                    0003H     0020H                  *** GAP ***
+            CODE    0023H     0003H     ABSOLUTE     
+                    0026H     07DAH                  *** GAP ***
+            CODE    0800H     008CH     UNIT         ?C_C51STARTUP
+            CODE    088CH     0022H     UNIT         ?PR?NAME?INTRPT2
+            CODE    08AEH     0012H     UNIT         ?PR?MAIN?INTRPT2
+            CODE    08C0H     000EH     UNIT         ?C_INITSEG
+
+
+
+OVERLAY MAP OF MODULE:   ..\intrpt (INTRPT2)
+
+
+SEGMENT
+  +--> CALLED SEGMENT
+---------------------
+?C_C51STARTUP
+  +--> ?PR?MAIN?INTRPT2
+  +--> ?C_INITSEG
+
+
+
+SYMBOL TABLE OF MODULE:  ..\intrpt (INTRPT2)
+
+  VALUE           TYPE          NAME
+  ----------------------------------
+
+  -------         MODULE        INTRPT2
+  C:0000H         SYMBOL        _ICE_DUMMY_
+  D:00A8H         PUBLIC        IE
+  B:0098H.1       PUBLIC        TI
+  C:088CH         PUBLIC        name
+BL51 BANKED LINKER/LOCATER V6.22                                                      01/07/2016  16:31:32  PAGE 2
+
+
+  C:08AEH         PUBLIC        main
+  D:0008H         PUBLIC        strng
+  D:0099H         PUBLIC        SBUF
+  D:0098H         PUBLIC        SCON
+  D:0089H         PUBLIC        TMOD
+  D:008DH         PUBLIC        TH1
+  B:0088H.6       PUBLIC        TR1
+  D:0013H         PUBLIC        i
+  -------         PROC          NAME
+  C:088CH         LINE#         4
+  C:0897H         LINE#         6
+  C:089FH         LINE#         7
+  C:08A3H         LINE#         8
+  C:08A5H         LINE#         9
+  -------         ENDPROC       NAME
+  -------         PROC          MAIN
+  C:08AEH         LINE#         10
+  C:08AEH         LINE#         11
+  C:08AEH         LINE#         12
+  C:08B1H         LINE#         13
+  C:08B4H         LINE#         14
+  C:08B7H         LINE#         15
+  C:08BAH         LINE#         16
+  C:08BCH         LINE#         17
+  C:08BEH         LINE#         18
+  C:08BEH         LINE#         19
+  -------         ENDPROC       MAIN
+  -------         ENDMOD        INTRPT2
+
+******************************************************************************
+* RESTRICTED VERSION WITH 0800H BYTE CODE SIZE LIMIT; USED: 0044H BYTE ( 3%) *
+******************************************************************************
+
+Program Size: data=22.0 xdata=0 code=212
+LINK/LOCATE RUN COMPLETE.  0 WARNING(S),  0 ERROR(S)

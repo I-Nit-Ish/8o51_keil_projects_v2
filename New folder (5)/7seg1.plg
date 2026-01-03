@@ -1,0 +1,57 @@
+<html>
+<body>
+<pre>
+<h1>µVision Build Log</h1>
+<h2>Project:</h2>
+C:\Users\Nitish Deogam\Desktop\keil project\led11.uvproj
+Project File Date:  12/29/2015
+
+<h2>Output:</h2>
+compiling led11.c...
+led11.c - 0 Error(s), 0 Warning(s).
+Build target 'Target 1'
+linking...
+*** ERROR L104: MULTIPLE PUBLIC DEFINITIONS
+    SYMBOL:  _DELAY
+    MODULE:  led11.obj (LED11)
+*** ERROR L104: MULTIPLE PUBLIC DEFINITIONS
+    SYMBOL:  MAIN
+    MODULE:  led11.obj (LED11)
+*** WARNING L16: UNCALLED SEGMENT, IGNORED FOR OVERLAY PROCESS
+    SEGMENT: ?PR?MAIN?LED11
+Program Size: data=15.0 xdata=0 code=309
+Target not created
+Rebuild target 'Target 1'
+compiling led12.c...
+compiling led11.c...
+linking...
+*** ERROR L104: MULTIPLE PUBLIC DEFINITIONS
+    SYMBOL:  _DELAY
+    MODULE:  led11.obj (LED11)
+*** ERROR L104: MULTIPLE PUBLIC DEFINITIONS
+    SYMBOL:  MAIN
+    MODULE:  led11.obj (LED11)
+*** WARNING L16: UNCALLED SEGMENT, IGNORED FOR OVERLAY PROCESS
+    SEGMENT: ?PR?MAIN?LED11
+Program Size: data=15.0 xdata=0 code=309
+Target not created
+compiling led11.c...
+led11.c - 0 Error(s), 0 Warning(s).
+Rebuild target 'Target 1'
+compiling led11.c...
+linking...
+Program Size: data=15.0 xdata=0 code=214
+creating hex file from "led11"...
+"led11" - 0 Error(s), 0 Warning(s).
+Rebuild target 'Target 1'
+compiling led11.c...
+linking...
+Program Size: data=15.0 xdata=0 code=214
+creating hex file from "led11"...
+"led11" - 0 Error(s), 0 Warning(s).
+Rebuild target 'Target 1'
+compiling led11.c...
+linking...
+Program Size: data=15.0 xdata=0 code=214
+creating hex file from "led11"...
+"led11" - 0 Error(s), 0 Warning(s).

@@ -1,0 +1,3 @@
+"..\intrpt.obj" 
+TO "..\serialtrns" 
+PRINT(".\serialtrns.m51")

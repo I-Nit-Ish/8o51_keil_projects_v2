@@ -1,0 +1,3 @@
+"..\serialtrns.obj" 
+TO "..\timer2" 
+PRINT(".\timer2.m51")

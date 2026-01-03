@@ -1,0 +1,57 @@
+C51 COMPILER V9.50a   SERIALTRNS                                                           01/07/2016 15:36:25 PAGE 1   
+
+
+C51 COMPILER V9.50a, COMPILATION OF MODULE SERIALTRNS
+OBJECT MODULE PLACED IN ..\serialtrns.obj
+COMPILER INVOKED BY: C:\Keil\C51\BIN\C51.EXE ..\serialtrns.c BROWSE DEBUG OBJECTEXTEND TABS(2) OBJECT(..\serialtrns.obj)
+
+line level    source
+
+   1          #include<REG51.H>
+   2          #include<stdio.h>
+   3          unsigned char strng[]="Gone Girl\r";
+   4          void main()
+   5          {   
+   6   1        int i;
+   7   1        i=0;
+   8   1          TMOD=0x20;
+   9   1          SCON=0x50;
+  10   1          TH1=0xFD;
+  11   1          TR1=1;
+  12   1          TI=1;
+  13   1        while(1)
+  14   1        {
+  15   2        while(strng[i]!='\0')
+  16   2        //for(i=0; i<=10; i++)
+  17   2        //do
+  18   2        {
+  19   3          while(!TI)
+  20   3          {};   
+  21   3          SBUF=(strng[i]);
+  22   3          //SBUF="\n";
+  23   3            
+  24   3          i++;
+  25   3          TI=0;
+  26   3        
+  27   3        }
+  28   2        i=0;
+  29   2      }
+  30   1        //while(strng[i]!='\0');
+  31   1        //while(1)
+  32   1        //{};
+  33   1          
+  34   1        }
+
+
+MODULE INFORMATION:   STATIC OVERLAYABLE
+   CODE SIZE        =     47    ----
+   CONSTANT SIZE    =   ----    ----
+   XDATA SIZE       =   ----    ----
+   PDATA SIZE       =   ----    ----
+   DATA SIZE        =     11    ----
+   IDATA SIZE       =   ----    ----
+   BIT SIZE         =   ----    ----
+END OF MODULE INFORMATION.
+
+
+C51 COMPILATION COMPLETE.  0 WARNING(S),  0 ERROR(S)

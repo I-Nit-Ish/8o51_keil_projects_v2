@@ -1,0 +1,97 @@
+#include<REG51.H>
+#include<intrins.h>
+void delay(unsigned int j);
+void main()
+{
+	P2=0x00;
+	while(1)
+	{
+		P2=0x01;
+		delay(100);
+		P2=0x02;
+		delay(100);
+		P2=0x04;
+		delay(100);
+		P2=0x08;
+		delay(100);
+		P2=0x10;
+		delay(100);
+		P2=0x20;
+		delay(100);
+		P2=0x40;
+		delay(100);
+		P2=0x80;
+		delay(100);
+		P2=0x81;
+		delay(100);
+		P2=0x82;
+		delay(100);
+		P2=0x84;
+		delay(100);
+		P2=0x88;
+		delay(100);
+		P2=0x90;
+		delay(100);
+		P2=0xA0;
+		delay(100);
+		P2=0xC0;
+		delay(100);
+		P2=0xC1;
+		delay(100);
+		P2=0xC2;
+		delay(100);
+		P2=0xC4;
+		delay(100);
+		P2=0xC8;
+		delay(100);
+		P2=0xD0;
+		delay(100);
+		P2=0xE0;
+		delay(100);
+		P2=0xE1;
+		delay(100);
+		P2=0xE2;
+		delay(100);
+		P2=0xE4;
+		delay(100);
+		P2=0xE8;
+		delay(100);
+		P2=0xF0;
+		delay(100);
+		P2=0xF1;
+		delay(100);
+		P2=0xF2;
+		delay(100);
+		P2=0xF4;
+		delay(100);
+		P2=0xF8;
+		delay(100);
+		P2=0xF1;
+		delay(100);
+		P2=0xF2;
+		delay(100);
+		P2=0xF4;
+		delay(100);
+		P2=0xF8;
+		delay(100);
+		P2=0xF9;
+		delay(100);
+		P2=0xFA;
+		delay(100);
+		P2=0xFC;
+		delay(100);
+		P2=0xFD;
+		delay(100);
+		P2=0xFE;
+		delay(100);
+		P2=0xFF;
+		delay(100);
+		
+	};
+}
+	void delay(unsigned int j)
+	{
+		unsigned int i,k;
+		for(i=0;i<j;i++)
+		for(k=0;k<120;k++);
+	}

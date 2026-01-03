@@ -1,0 +1,42 @@
+C51 COMPILER V9.50a   INTRPT                                                               01/09/2016 12:29:09 PAGE 1   
+
+
+C51 COMPILER V9.50a, COMPILATION OF MODULE INTRPT
+OBJECT MODULE PLACED IN ..\intrpt.obj
+COMPILER INVOKED BY: C:\Keil\C51\BIN\C51.EXE ..\intrpt.c BROWSE DEBUG OBJECTEXTEND TABS(2) OBJECT(..\intrpt.obj)
+
+line level    source
+
+   1          #include<REG51.H>
+   2          void name(void) interrupt 4
+   3          {
+   4   1      SBUF='k';
+   5   1      TI=0;
+   6   1      }
+   7          void main()
+   8          {   
+   9   1        //int i;
+  10   1        //i=0;
+  11   1          TMOD=0x20;
+  12   1          SCON=0x50;
+  13   1          TH1=0xFD;
+  14   1          IE=0x90;
+  15   1          TR1=1;
+  16   1          TI=1;
+  17   1        while(1)
+  18   1        {};
+  19   1        }
+
+
+MODULE INFORMATION:   STATIC OVERLAYABLE
+   CODE SIZE        =     24    ----
+   CONSTANT SIZE    =   ----    ----
+   XDATA SIZE       =   ----    ----
+   PDATA SIZE       =   ----    ----
+   DATA SIZE        =   ----    ----
+   IDATA SIZE       =   ----    ----
+   BIT SIZE         =   ----    ----
+END OF MODULE INFORMATION.
+
+
+C51 COMPILATION COMPLETE.  0 WARNING(S),  0 ERROR(S)

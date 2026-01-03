@@ -1,0 +1,75 @@
+C51 COMPILER V9.50a   LED9                                                                 12/28/2015 14:32:51 PAGE 1   
+
+
+C51 COMPILER V9.50a, COMPILATION OF MODULE LED9
+OBJECT MODULE PLACED IN led9.OBJ
+COMPILER INVOKED BY: C:\Keil\C51\BIN\C51.EXE led9.c BROWSE DEBUG OBJECTEXTEND TABS(2)
+
+line level    source
+
+   1          #include<REGX51.H>
+   2          void delay(unsigned int);
+   3          unsigned int i,j,k,l,m,n,o,p,q;
+   4          void main()
+   5          {
+   6   1        while(1)
+   7   1        {
+   8   2          for(i=1;i<=128;i=i*2)
+   9   2          {
+  10   3            P2=i;
+  11   3            delay(20000);
+  12   3          }
+  13   2          for(j=192;j>=3;j=j/2)
+  14   2          {
+  15   3            P2=j;
+  16   3            delay(20000);
+  17   3          }
+  18   2          for(k=7;k<=224;k=k*2)
+  19   2          {
+  20   3            P2=k;
+  21   3            delay(20000);
+  22   3          } 
+  23   2          for(l=240;l>=15;l=l/2)
+  24   2          {
+  25   3            P2=l;
+  26   3            delay(20000);
+  27   3          }
+  28   2          for(m=31;m<=248;m=m*2)
+  29   2          {
+  30   3            P2=m;
+  31   3            delay(20000);
+  32   3          }
+  33   2          for(n=252;n>=63;n=n/2)
+  34   2          {
+  35   3            P2=n;
+  36   3            delay(20000);
+  37   3          }
+  38   2          for(o=127;o<=255;o=o*2)
+  39   2          {
+  40   3            P2=o;
+  41   3            delay(20000);
+  42   3          }
+  43   2      }
+  44   1      }
+  45          void delay(unsigned int counter)
+  46          {
+  47   1        while(counter--);
+  48   1      }
+  49          
+  50            
+
+
+MODULE INFORMATION:   STATIC OVERLAYABLE
+   CODE SIZE        =    270    ----
+   CONSTANT SIZE    =   ----    ----
+C51 COMPILER V9.50a   LED9                                                                 12/28/2015 14:32:51 PAGE 2   
+
+   XDATA SIZE       =   ----    ----
+   PDATA SIZE       =   ----    ----
+   DATA SIZE        =     18    ----
+   IDATA SIZE       =   ----    ----
+   BIT SIZE         =   ----    ----
+END OF MODULE INFORMATION.
+
+
+C51 COMPILATION COMPLETE.  0 WARNING(S),  0 ERROR(S)

@@ -1,0 +1,69 @@
+C51 COMPILER V9.50a   INTRPT2                                                              01/09/2016 12:29:44 PAGE 1   
+
+
+C51 COMPILER V9.50a, COMPILATION OF MODULE INTRPT2
+OBJECT MODULE PLACED IN ..\intrpt2.obj
+COMPILER INVOKED BY: C:\Keil\C51\BIN\C51.EXE ..\intrpt2.c BROWSE DEBUG OBJECTEXTEND TABS(2) OBJECT(..\intrpt2.obj)
+
+line level    source
+
+   1          #include<REG51.H>
+   2          sbit led=P2^0;
+   3          sbit sw=P3^2;
+   4          sbit led2=P2^2;
+   5          unsigned char strng[]="Gone Girl";
+   6          int i;
+   7          void name(void) interrupt 4
+   8          {
+   9   1        if(strng[i]!='\0')
+  10   1       {
+  11   2        //SBUF='K';
+  12   2       SBUF=strng[i];
+  13   2       i++;
+  14   2       TI=0;
+  15   2       }
+  16   1       else
+  17   1       {
+  18   2         i=0;
+  19   2       }
+  20   1      }
+  21          void timer(void) interrupt 1
+  22          {
+  23   1      led=~led;
+  24   1      }
+  25          void ext (void) interrupt 0
+  26          {
+  27   1        led2=~led2;
+  28   1      }
+  29          void main()
+  30          {   
+  31   1        led=0;
+  32   1        i=0;
+  33   1          TMOD=0x21;
+  34   1          SCON=0x50;
+  35   1          TH0=0x00;
+  36   1          TH0=0x00;
+  37   1          IE=0x92;
+  38   1          TR1=1;
+  39   1         TR0=1;
+  40   1          TI=1;
+  41   1        IT0=1;
+  42   1        while(1)
+  43   1        {};
+  44   1      }
+
+
+MODULE INFORMATION:   STATIC OVERLAYABLE
+   CODE SIZE        =     84    ----
+   CONSTANT SIZE    =   ----    ----
+   XDATA SIZE       =   ----    ----
+   PDATA SIZE       =   ----    ----
+   DATA SIZE        =     12    ----
+   IDATA SIZE       =   ----    ----
+   BIT SIZE         =   ----    ----
+END OF MODULE INFORMATION.
+
+C51 COMPILER V9.50a   INTRPT2                                                              01/09/2016 12:29:44 PAGE 2   
+
+
+C51 COMPILATION COMPLETE.  0 WARNING(S),  0 ERROR(S)

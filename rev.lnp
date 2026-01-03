@@ -1,0 +1,3 @@
+"..\rev.obj" 
+TO "..\rev" 
+PRINT(".\rev.m51")

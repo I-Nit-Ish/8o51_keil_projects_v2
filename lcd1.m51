@@ -1,0 +1,156 @@
+BL51 BANKED LINKER/LOCATER V6.22                                                        01/05/2016  12:49:34  PAGE 1
+
+
+BL51 BANKED LINKER/LOCATER V6.22, INVOKED BY:
+C:\KEIL\C51\BIN\BL51.EXE .\LCD1\LCD2.obj TO .\LCD1\lcd1 PRINT (.\lcd1.m51)
+
+
+MEMORY MODEL: SMALL
+
+
+INPUT MODULES INCLUDED:
+  .\LCD1\LCD2.obj (LCD2)
+  C:\KEIL\C51\LIB\C51S.LIB (?C_STARTUP)
+
+
+LINK MAP OF MODULE:  .\LCD1\lcd1 (LCD2)
+
+
+            TYPE    BASE      LENGTH    RELOCATION   SEGMENT NAME
+            -----------------------------------------------------
+
+            * * * * * * *   D A T A   M E M O R Y   * * * * * * *
+            REG     0000H     0008H     ABSOLUTE     "REG BANK 0"
+            DATA    0008H     0002H     UNIT         _DATA_GROUP_
+            IDATA   000AH     0001H     UNIT         ?STACK
+
+            * * * * * * *   C O D E   M E M O R Y   * * * * * * *
+            CODE    0000H     0003H     ABSOLUTE     
+                    0003H     07FDH                  *** GAP ***
+            CODE    0800H     0050H     UNIT         ?PR?MAIN?LCD2
+            CODE    0850H     0028H     UNIT         ?PR?_DELAY?LCD2
+            CODE    0878H     000CH     UNIT         ?C_C51STARTUP
+            CODE    0884H     000BH     UNIT         ?PR?LCD_DATA?LCD2
+            CODE    088FH     0008H     UNIT         ?PR?LCD_CMD?LCD2
+
+
+
+OVERLAY MAP OF MODULE:   .\LCD1\lcd1 (LCD2)
+
+
+SEGMENT                          DATA_GROUP 
+  +--> CALLED SEGMENT          START    LENGTH
+----------------------------------------------
+?C_C51STARTUP                  -----    -----
+  +--> ?PR?MAIN?LCD2
+
+?PR?MAIN?LCD2                  0008H    0002H
+  +--> ?PR?LCD_CMD?LCD2
+  +--> ?PR?LCD_DATA?LCD2
+  +--> ?PR?_DELAY?LCD2
+
+?PR?LCD_CMD?LCD2               -----    -----
+  +--> ?PR?_DELAY?LCD2
+
+?PR?LCD_DATA?LCD2              -----    -----
+  +--> ?PR?_DELAY?LCD2
+
+
+
+SYMBOL TABLE OF MODULE:  .\LCD1\lcd1 (LCD2)
+
+BL51 BANKED LINKER/LOCATER V6.22                                                      01/05/2016  12:49:34  PAGE 2
+
+
+  VALUE           TYPE          NAME
+  ----------------------------------
+
+  -------         MODULE        LCD2
+  C:0000H         SYMBOL        _ICE_DUMMY_
+  D:00A0H         PUBLIC        P2
+  D:00B0H         PUBLIC        P3
+  C:0858H         PUBLIC        _delay
+  C:0800H         PUBLIC        main
+  C:0887H         PUBLIC        lcd_data
+  C:088FH         PUBLIC        lcd_cmd
+  B:00A0H.7       PUBLIC        en
+  B:00A0H.5       PUBLIC        rs
+  B:00A0H.6       PUBLIC        rw
+  -------         PROC          MAIN
+  -------         DO            
+  D:0008H         SYMBOL        i
+  -------         ENDDO         
+  C:0800H         LINE#         8
+  C:0800H         LINE#         9
+  C:0800H         LINE#         11
+  C:0803H         LINE#         12
+  C:0805H         LINE#         13
+  C:0805H         LINE#         14
+  C:0805H         LINE#         16
+  C:0808H         LINE#         17
+  C:080BH         LINE#         19
+  C:080EH         LINE#         20
+  C:0811H         LINE#         22
+  C:0814H         LINE#         23
+  C:0817H         LINE#         25
+  C:0817H         LINE#         26
+  C:081AH         LINE#         28
+  C:081AH         LINE#         29
+  C:081DH         LINE#         31
+  C:0820H         LINE#         32
+  C:0823H         LINE#         34
+  C:0826H         LINE#         35
+  C:0829H         LINE#         37
+  C:082EH         LINE#         38
+  C:082EH         LINE#         40
+  C:0835H         LINE#         42
+  C:0838H         LINE#         43
+  C:083BH         LINE#         45
+  -------         ENDPROC       MAIN
+  -------         PROC          L?0019
+  -------         ENDPROC       L?0019
+  -------         PROC          LCD_DATA
+  C:0887H         LINE#         48
+  C:0887H         LINE#         49
+  C:0887H         LINE#         50
+  C:0889H         LINE#         51
+  C:0889H         LINE#         52
+  C:0889H         LINE#         53
+  C:088CH         LINE#         54
+  C:088EH         LINE#         55
+  -------         ENDPROC       LCD_DATA
+BL51 BANKED LINKER/LOCATER V6.22                                                      01/05/2016  12:49:34  PAGE 3
+
+
+  -------         PROC          LCD_CMD
+  C:088FH         LINE#         56
+  C:088FH         LINE#         57
+  C:088FH         LINE#         58
+  C:0891H         LINE#         59
+  C:0891H         LINE#         60
+  C:0891H         LINE#         61
+  C:0894H         LINE#         62
+  C:0896H         LINE#         63
+  -------         ENDPROC       LCD_CMD
+  -------         PROC          L?0020
+  -------         ENDPROC       L?0020
+  -------         PROC          _DELAY
+  D:0006H         SYMBOL        temp
+  -------         DO            
+  D:0004H         SYMBOL        i
+  D:0002H         SYMBOL        j
+  -------         ENDDO         
+  C:0858H         LINE#         64
+  C:0858H         LINE#         65
+  C:0858H         LINE#         67
+  C:0862H         LINE#         68
+  C:0877H         LINE#         69
+  -------         ENDPROC       _DELAY
+  -------         ENDMOD        LCD2
+
+******************************************************************************
+* RESTRICTED VERSION WITH 0800H BYTE CODE SIZE LIMIT; USED: 008BH BYTE ( 6%) *
+******************************************************************************
+
+Program Size: data=11.0 xdata=0 code=154
+LINK/LOCATE RUN COMPLETE.  0 WARNING(S),  0 ERROR(S)

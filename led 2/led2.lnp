@@ -1,0 +1,3 @@
+".\led 2\led12.obj" 
+TO ".\led 2\led2" 
+PRINT(".\led2.m51")

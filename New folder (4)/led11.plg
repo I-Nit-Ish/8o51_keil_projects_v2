@@ -1,0 +1,454 @@
+<html>
+<body>
+<pre>
+<h1>µVision Build Log</h1>
+<h2>Project:</h2>
+C:\Users\Nitish Deogam\Desktop\keil project\led11.uvproj
+Project File Date:  12/29/2015
+
+<h2>Output:</h2>
+compiling led11.c...
+led11.c - 0 Error(s), 0 Warning(s).
+Rebuild target 'Target 1'
+compiling led11.c...
+linking...
+Program Size: data=15.0 xdata=0 code=134
+creating hex file from "led11"...
+"led11" - 0 Error(s), 0 Warning(s).
+compiling led11.c...
+led11.c - 0 Error(s), 0 Warning(s).
+Build target 'Target 1'
+linking...
+Program Size: data=15.0 xdata=0 code=134
+creating hex file from "led11"...
+"led11" - 0 Error(s), 0 Warning(s).
+Rebuild target 'Target 1'
+compiling led11.c...
+linking...
+Program Size: data=15.0 xdata=0 code=134
+creating hex file from "led11"...
+"led11" - 0 Error(s), 0 Warning(s).
+compiling led11.c...
+led11.c - 0 Error(s), 0 Warning(s).
+Build target 'Target 1'
+linking...
+Program Size: data=15.0 xdata=0 code=137
+creating hex file from "led11"...
+"led11" - 0 Error(s), 0 Warning(s).
+Rebuild target 'Target 1'
+compiling led11.c...
+linking...
+Program Size: data=15.0 xdata=0 code=137
+creating hex file from "led11"...
+"led11" - 0 Error(s), 0 Warning(s).
+compiling 7seg2.c...
+7seg2.c(8): error C202: 'i': undefined identifier
+7seg2.c(14): error C202: 'i': undefined identifier
+7seg2.c(36): error C202: 'i': undefined identifier
+7seg2.c(40): error C202: 'i': undefined identifier
+7seg2.c(62): error C202: 'i': undefined identifier
+7seg2.c(66): error C202: 'i': undefined identifier
+7seg2.c(88): error C202: 'i': undefined identifier
+7seg2.c(92): error C202: 'i': undefined identifier
+7seg2.c(114): error C202: 'i': undefined identifier
+7seg2.c(118): error C202: 'i': undefined identifier
+7seg2.c(140): error C202: 'i': undefined identifier
+7seg2.c(144): error C202: 'i': undefined identifier
+7seg2.c(166): error C202: 'i': undefined identifier
+7seg2.c(170): error C202: 'i': undefined identifier
+7seg2.c(192): error C202: 'i': undefined identifier
+7seg2.c(196): error C202: 'i': undefined identifier
+7seg2.c(218): error C202: 'i': undefined identifier
+7seg2.c(222): error C202: 'i': undefined identifier
+7seg2.c(244): error C202: 'i': undefined identifier
+7seg2.c - 19 Error(s), 0 Warning(s).
+compiling 7seg2.c...
+7seg2.c(15): warning C276: constant in condition expression
+7seg2.c(41): warning C276: constant in condition expression
+7seg2.c(67): warning C276: constant in condition expression
+7seg2.c(93): warning C276: constant in condition expression
+7seg2.c(119): warning C276: constant in condition expression
+7seg2.c(145): warning C276: constant in condition expression
+7seg2.c(171): warning C276: constant in condition expression
+7seg2.c(197): warning C276: constant in condition expression
+7seg2.c(223): warning C276: constant in condition expression
+7seg2.c - 0 Error(s), 9 Warning(s).
+Build target 'Target 1'
+linking...
+Program Size: data=11.0 xdata=0 code=158
+creating hex file from "led11"...
+"led11" - 0 Error(s), 0 Warning(s).
+Rebuild target 'Target 1'
+compiling 7seg2.c...
+7seg2.c(15): warning C276: constant in condition expression
+7seg2.c(41): warning C276: constant in condition expression
+7seg2.c(67): warning C276: constant in condition expression
+7seg2.c(93): warning C276: constant in condition expression
+7seg2.c(119): warning C276: constant in condition expression
+7seg2.c(145): warning C276: constant in condition expression
+7seg2.c(171): warning C276: constant in condition expression
+7seg2.c(197): warning C276: constant in condition expression
+7seg2.c(223): warning C276: constant in condition expression
+linking...
+Program Size: data=11.0 xdata=0 code=158
+creating hex file from "led11"...
+"led11" - 0 Error(s), 9 Warning(s).
+Build target 'Target 1'
+linking...
+Program Size: data=11.0 xdata=0 code=158
+creating hex file from "led11"...
+"led11" - 0 Error(s), 0 Warning(s).
+compiling 7seg2.c...
+7seg2.c(15): warning C276: constant in condition expression
+7seg2.c(41): warning C276: constant in condition expression
+7seg2.c(67): warning C276: constant in condition expression
+7seg2.c(93): warning C276: constant in condition expression
+7seg2.c(119): warning C276: constant in condition expression
+7seg2.c(145): warning C276: constant in condition expression
+7seg2.c(171): warning C276: constant in condition expression
+7seg2.c(197): warning C276: constant in condition expression
+7seg2.c(223): warning C276: constant in condition expression
+7seg2.c - 0 Error(s), 9 Warning(s).
+compiling 7seg2.c...
+7seg2.c(15): warning C276: constant in condition expression
+7seg2.c(41): warning C276: constant in condition expression
+7seg2.c(67): warning C276: constant in condition expression
+7seg2.c(93): warning C276: constant in condition expression
+7seg2.c(119): warning C276: constant in condition expression
+7seg2.c(145): warning C276: constant in condition expression
+7seg2.c(171): warning C276: constant in condition expression
+7seg2.c(197): warning C276: constant in condition expression
+7seg2.c(223): warning C276: constant in condition expression
+7seg2.c - 0 Error(s), 9 Warning(s).
+Build target 'Target 1'
+linking...
+Program Size: data=11.0 xdata=0 code=158
+creating hex file from "led11"...
+"led11" - 0 Error(s), 0 Warning(s).
+Rebuild target 'Target 1'
+compiling 7seg2.c...
+7seg2.c(15): warning C276: constant in condition expression
+7seg2.c(41): warning C276: constant in condition expression
+7seg2.c(67): warning C276: constant in condition expression
+7seg2.c(93): warning C276: constant in condition expression
+7seg2.c(119): warning C276: constant in condition expression
+7seg2.c(145): warning C276: constant in condition expression
+7seg2.c(171): warning C276: constant in condition expression
+7seg2.c(197): warning C276: constant in condition expression
+7seg2.c(223): warning C276: constant in condition expression
+linking...
+Program Size: data=11.0 xdata=0 code=158
+creating hex file from "led11"...
+"led11" - 0 Error(s), 9 Warning(s).
+compiling 7seg2.c...
+7seg2.c(15): warning C276: constant in condition expression
+7seg2.c(41): warning C276: constant in condition expression
+7seg2.c(67): warning C276: constant in condition expression
+7seg2.c(93): warning C276: constant in condition expression
+7seg2.c(119): warning C276: constant in condition expression
+7seg2.c(145): warning C276: constant in condition expression
+7seg2.c(171): warning C276: constant in condition expression
+7seg2.c(197): warning C276: constant in condition expression
+7seg2.c(223): warning C276: constant in condition expression
+7seg2.c - 0 Error(s), 9 Warning(s).
+Build target 'Target 1'
+linking...
+Program Size: data=11.0 xdata=0 code=158
+creating hex file from "7seg2"...
+"7seg2" - 0 Error(s), 0 Warning(s).
+Rebuild target 'Target 1'
+compiling 7seg2.c...
+7seg2.c(15): warning C276: constant in condition expression
+7seg2.c(41): warning C276: constant in condition expression
+7seg2.c(67): warning C276: constant in condition expression
+7seg2.c(93): warning C276: constant in condition expression
+7seg2.c(119): warning C276: constant in condition expression
+7seg2.c(145): warning C276: constant in condition expression
+7seg2.c(171): warning C276: constant in condition expression
+7seg2.c(197): warning C276: constant in condition expression
+7seg2.c(223): warning C276: constant in condition expression
+linking...
+Program Size: data=11.0 xdata=0 code=158
+creating hex file from "7seg2"...
+"7seg2" - 0 Error(s), 9 Warning(s).
+compiling 7seg2.c...
+7seg2.c(15): warning C276: constant in condition expression
+7seg2.c(41): warning C276: constant in condition expression
+7seg2.c(67): warning C276: constant in condition expression
+7seg2.c(93): warning C276: constant in condition expression
+7seg2.c(119): warning C276: constant in condition expression
+7seg2.c(145): warning C276: constant in condition expression
+7seg2.c(171): warning C276: constant in condition expression
+7seg2.c(197): warning C276: constant in condition expression
+7seg2.c(223): warning C276: constant in condition expression
+7seg2.c - 0 Error(s), 9 Warning(s).
+Build target 'Target 1'
+linking...
+Program Size: data=11.0 xdata=0 code=158
+creating hex file from "7seg2"...
+"7seg2" - 0 Error(s), 0 Warning(s).
+Rebuild target 'Target 1'
+compiling 7seg2.c...
+7seg2.c(15): warning C276: constant in condition expression
+7seg2.c(41): warning C276: constant in condition expression
+7seg2.c(67): warning C276: constant in condition expression
+7seg2.c(93): warning C276: constant in condition expression
+7seg2.c(119): warning C276: constant in condition expression
+7seg2.c(145): warning C276: constant in condition expression
+7seg2.c(171): warning C276: constant in condition expression
+7seg2.c(197): warning C276: constant in condition expression
+7seg2.c(223): warning C276: constant in condition expression
+linking...
+Program Size: data=11.0 xdata=0 code=158
+creating hex file from "7seg2"...
+"7seg2" - 0 Error(s), 9 Warning(s).
+compiling 7seg2.c...
+7seg2.c(16): warning C276: constant in condition expression
+7seg2.c(42): warning C276: constant in condition expression
+7seg2.c(68): warning C276: constant in condition expression
+7seg2.c(94): warning C276: constant in condition expression
+7seg2.c(120): warning C276: constant in condition expression
+7seg2.c(146): warning C276: constant in condition expression
+7seg2.c(172): warning C276: constant in condition expression
+7seg2.c(198): warning C276: constant in condition expression
+7seg2.c(224): warning C276: constant in condition expression
+7seg2.c - 0 Error(s), 9 Warning(s).
+Build target 'Target 1'
+linking...
+Program Size: data=11.0 xdata=0 code=160
+creating hex file from "7seg2"...
+"7seg2" - 0 Error(s), 0 Warning(s).
+Rebuild target 'Target 1'
+compiling 7seg2.c...
+7seg2.c(16): warning C276: constant in condition expression
+7seg2.c(42): warning C276: constant in condition expression
+7seg2.c(68): warning C276: constant in condition expression
+7seg2.c(94): warning C276: constant in condition expression
+7seg2.c(120): warning C276: constant in condition expression
+7seg2.c(146): warning C276: constant in condition expression
+7seg2.c(172): warning C276: constant in condition expression
+7seg2.c(198): warning C276: constant in condition expression
+7seg2.c(224): warning C276: constant in condition expression
+linking...
+Program Size: data=11.0 xdata=0 code=160
+creating hex file from "7seg2"...
+"7seg2" - 0 Error(s), 9 Warning(s).
+compiling 7seg2.c...
+7seg2.c(16): warning C276: constant in condition expression
+7seg2.c(42): warning C276: constant in condition expression
+7seg2.c(68): warning C276: constant in condition expression
+7seg2.c(94): warning C276: constant in condition expression
+7seg2.c(120): warning C276: constant in condition expression
+7seg2.c(146): warning C276: constant in condition expression
+7seg2.c(172): warning C276: constant in condition expression
+7seg2.c(198): warning C276: constant in condition expression
+7seg2.c(224): warning C276: constant in condition expression
+7seg2.c - 0 Error(s), 9 Warning(s).
+Build target 'Target 1'
+linking...
+Program Size: data=11.0 xdata=0 code=160
+creating hex file from "7seg2"...
+"7seg2" - 0 Error(s), 0 Warning(s).
+Rebuild target 'Target 1'
+compiling 7seg2.c...
+7seg2.c(16): warning C276: constant in condition expression
+7seg2.c(42): warning C276: constant in condition expression
+7seg2.c(68): warning C276: constant in condition expression
+7seg2.c(94): warning C276: constant in condition expression
+7seg2.c(120): warning C276: constant in condition expression
+7seg2.c(146): warning C276: constant in condition expression
+7seg2.c(172): warning C276: constant in condition expression
+7seg2.c(198): warning C276: constant in condition expression
+7seg2.c(224): warning C276: constant in condition expression
+linking...
+Program Size: data=11.0 xdata=0 code=160
+creating hex file from "7seg2"...
+"7seg2" - 0 Error(s), 9 Warning(s).
+compiling 7seg2.c...
+7seg2.c(16): warning C276: constant in condition expression
+7seg2.c(42): warning C276: constant in condition expression
+7seg2.c(68): warning C276: constant in condition expression
+7seg2.c(94): warning C276: constant in condition expression
+7seg2.c(120): warning C276: constant in condition expression
+7seg2.c(146): warning C276: constant in condition expression
+7seg2.c(172): warning C276: constant in condition expression
+7seg2.c(198): warning C276: constant in condition expression
+7seg2.c(224): warning C276: constant in condition expression
+7seg2.c - 0 Error(s), 9 Warning(s).
+Build target 'Target 1'
+linking...
+Program Size: data=11.0 xdata=0 code=160
+creating hex file from "7seg2"...
+"7seg2" - 0 Error(s), 0 Warning(s).
+Rebuild target 'Target 1'
+compiling 7seg2.c...
+7seg2.c(16): warning C276: constant in condition expression
+7seg2.c(42): warning C276: constant in condition expression
+7seg2.c(68): warning C276: constant in condition expression
+7seg2.c(94): warning C276: constant in condition expression
+7seg2.c(120): warning C276: constant in condition expression
+7seg2.c(146): warning C276: constant in condition expression
+7seg2.c(172): warning C276: constant in condition expression
+7seg2.c(198): warning C276: constant in condition expression
+7seg2.c(224): warning C276: constant in condition expression
+linking...
+Program Size: data=11.0 xdata=0 code=160
+creating hex file from "7seg2"...
+"7seg2" - 0 Error(s), 9 Warning(s).
+compiling 7seg2.c...
+7seg2.c(16): warning C276: constant in condition expression
+7seg2.c(42): warning C276: constant in condition expression
+7seg2.c(68): warning C276: constant in condition expression
+7seg2.c(94): warning C276: constant in condition expression
+7seg2.c(120): warning C276: constant in condition expression
+7seg2.c(146): warning C276: constant in condition expression
+7seg2.c(172): warning C276: constant in condition expression
+7seg2.c(198): warning C276: constant in condition expression
+7seg2.c(224): warning C276: constant in condition expression
+7seg2.c - 0 Error(s), 9 Warning(s).
+Build target 'Target 1'
+linking...
+Program Size: data=11.0 xdata=0 code=161
+creating hex file from "7seg2"...
+"7seg2" - 0 Error(s), 0 Warning(s).
+Rebuild target 'Target 1'
+compiling 7seg2.c...
+7seg2.c(16): warning C276: constant in condition expression
+7seg2.c(42): warning C276: constant in condition expression
+7seg2.c(68): warning C276: constant in condition expression
+7seg2.c(94): warning C276: constant in condition expression
+7seg2.c(120): warning C276: constant in condition expression
+7seg2.c(146): warning C276: constant in condition expression
+7seg2.c(172): warning C276: constant in condition expression
+7seg2.c(198): warning C276: constant in condition expression
+7seg2.c(224): warning C276: constant in condition expression
+linking...
+Program Size: data=11.0 xdata=0 code=161
+creating hex file from "7seg2"...
+"7seg2" - 0 Error(s), 9 Warning(s).
+compiling 7seg2.c...
+7seg2.c(10): warning C276: constant in condition expression
+7seg2.c(16): warning C276: constant in condition expression
+7seg2.c(42): warning C276: constant in condition expression
+7seg2.c(68): warning C276: constant in condition expression
+7seg2.c(94): warning C276: constant in condition expression
+7seg2.c(120): warning C276: constant in condition expression
+7seg2.c(146): warning C276: constant in condition expression
+7seg2.c(172): warning C276: constant in condition expression
+7seg2.c(198): warning C276: constant in condition expression
+7seg2.c(224): warning C276: constant in condition expression
+7seg2.c(249): error C141: syntax error near '}'
+7seg2.c - 1 Error(s), 10 Warning(s).
+compiling 7seg2.c...
+7seg2.c(10): warning C276: constant in condition expression
+7seg2.c(16): warning C276: constant in condition expression
+7seg2.c(42): warning C276: constant in condition expression
+7seg2.c(68): warning C276: constant in condition expression
+7seg2.c(94): warning C276: constant in condition expression
+7seg2.c(120): warning C276: constant in condition expression
+7seg2.c(146): warning C276: constant in condition expression
+7seg2.c(172): warning C276: constant in condition expression
+7seg2.c(198): warning C276: constant in condition expression
+7seg2.c(224): warning C276: constant in condition expression
+7seg2.c - 0 Error(s), 10 Warning(s).
+Build target 'Target 1'
+linking...
+Program Size: data=11.0 xdata=0 code=283
+creating hex file from "7seg2"...
+"7seg2" - 0 Error(s), 0 Warning(s).
+Rebuild target 'Target 1'
+compiling 7seg2.c...
+7seg2.c(10): warning C276: constant in condition expression
+7seg2.c(16): warning C276: constant in condition expression
+7seg2.c(42): warning C276: constant in condition expression
+7seg2.c(68): warning C276: constant in condition expression
+7seg2.c(94): warning C276: constant in condition expression
+7seg2.c(120): warning C276: constant in condition expression
+7seg2.c(146): warning C276: constant in condition expression
+7seg2.c(172): warning C276: constant in condition expression
+7seg2.c(198): warning C276: constant in condition expression
+7seg2.c(224): warning C276: constant in condition expression
+linking...
+Program Size: data=11.0 xdata=0 code=283
+creating hex file from "7seg2"...
+"7seg2" - 0 Error(s), 10 Warning(s).
+compiling 7seg2.c...
+7seg2.c(10): warning C276: constant in condition expression
+7seg2.c(16): warning C276: constant in condition expression
+7seg2.c(42): warning C276: constant in condition expression
+7seg2.c(68): warning C276: constant in condition expression
+7seg2.c(94): warning C276: constant in condition expression
+7seg2.c(120): warning C276: constant in condition expression
+7seg2.c(146): warning C276: constant in condition expression
+7seg2.c(172): warning C276: constant in condition expression
+7seg2.c(198): warning C276: constant in condition expression
+7seg2.c(224): warning C276: constant in condition expression
+7seg2.c - 0 Error(s), 10 Warning(s).
+Build target 'Target 1'
+linking...
+Program Size: data=11.0 xdata=0 code=282
+creating hex file from "7seg2"...
+"7seg2" - 0 Error(s), 0 Warning(s).
+Rebuild target 'Target 1'
+compiling 7seg2.c...
+7seg2.c(10): warning C276: constant in condition expression
+7seg2.c(16): warning C276: constant in condition expression
+7seg2.c(42): warning C276: constant in condition expression
+7seg2.c(68): warning C276: constant in condition expression
+7seg2.c(94): warning C276: constant in condition expression
+7seg2.c(120): warning C276: constant in condition expression
+7seg2.c(146): warning C276: constant in condition expression
+7seg2.c(172): warning C276: constant in condition expression
+7seg2.c(198): warning C276: constant in condition expression
+7seg2.c(224): warning C276: constant in condition expression
+linking...
+Program Size: data=11.0 xdata=0 code=282
+creating hex file from "7seg2"...
+"7seg2" - 0 Error(s), 10 Warning(s).
+compiling 7seg2.c...
+7seg2.c(10): error C141: syntax error near ')'
+7seg2.c - 1 Error(s), 0 Warning(s).
+compiling 7seg2.c...
+7seg2.c(16): warning C276: constant in condition expression
+7seg2.c(42): warning C276: constant in condition expression
+7seg2.c(68): warning C276: constant in condition expression
+7seg2.c(94): warning C276: constant in condition expression
+7seg2.c(120): warning C276: constant in condition expression
+7seg2.c(146): warning C276: constant in condition expression
+7seg2.c(172): warning C276: constant in condition expression
+7seg2.c(198): warning C276: constant in condition expression
+7seg2.c(224): warning C276: constant in condition expression
+7seg2.c - 0 Error(s), 9 Warning(s).
+Build target 'Target 1'
+linking...
+Program Size: data=11.0 xdata=0 code=293
+creating hex file from "7seg2"...
+"7seg2" - 0 Error(s), 0 Warning(s).
+Rebuild target 'Target 1'
+compiling 7seg2.c...
+7seg2.c(16): warning C276: constant in condition expression
+7seg2.c(42): warning C276: constant in condition expression
+7seg2.c(68): warning C276: constant in condition expression
+7seg2.c(94): warning C276: constant in condition expression
+7seg2.c(120): warning C276: constant in condition expression
+7seg2.c(146): warning C276: constant in condition expression
+7seg2.c(172): warning C276: constant in condition expression
+7seg2.c(198): warning C276: constant in condition expression
+7seg2.c(224): warning C276: constant in condition expression
+linking...
+Program Size: data=11.0 xdata=0 code=293
+creating hex file from "7seg2"...
+"7seg2" - 0 Error(s), 9 Warning(s).
+compiling 7seg3.c...
+7seg3.c - 0 Error(s), 0 Warning(s).
+Build target 'Target 1'
+linking...
+Program Size: data=9.0 xdata=0 code=110
+creating hex file from "7seg2"...
+"7seg2" - 0 Error(s), 0 Warning(s).
+Rebuild target 'Target 1'
+compiling 7seg3.c...
+linking...
+Program Size: data=9.0 xdata=0 code=110
+creating hex file from "7seg2"...
+"7seg2" - 0 Error(s), 0 Warning(s).

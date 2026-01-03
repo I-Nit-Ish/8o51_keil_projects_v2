@@ -1,0 +1,212 @@
+C51 COMPILER V9.50a   KEYPAD1                                                              01/06/2016 12:13:47 PAGE 1   
+
+
+C51 COMPILER V9.50a, COMPILATION OF MODULE KEYPAD1
+OBJECT MODULE PLACED IN keypad1.OBJ
+COMPILER INVOKED BY: C:\Keil\C51\BIN\C51.EXE keypad1.c BROWSE DEBUG OBJECTEXTEND TABS(2)
+
+line level    source
+
+   1          #include<REG51.H>
+   2          sbit rs=P2^5;
+   3          sbit rw=P2^6;
+   4          sbit en=P2^7;
+   5          sbit c1=P1^0;
+   6          sbit c2=P1^1;
+   7          sbit c3=P1^2;
+   8          sbit r1=P1^4;
+   9          sbit r2=P1^5;
+  10          sbit r3=P1^6;
+  11          sbit r4=P1^7;
+  12          void delay(unsigned int temp);
+  13          void lcd_cmd(void);
+  14          void lcd_data(void);
+  15          void main(void)
+  16          { 
+  17   1        P2=0x00;
+  18   1        P1=0x07;
+  19   1        P3=0x00;
+  20   1        while(1)
+  21   1        {
+  22   2        P3=0x38;
+  23   2        lcd_cmd();
+  24   2        P3=0x0e;
+  25   2        lcd_cmd();
+  26   2        P3=0x80;
+  27   2        lcd_cmd();
+  28   2        if(c1==0)
+  29   2      {
+  30   3      delay(100);
+  31   3      r1=0;
+  32   3      r2=1;
+  33   3      r3=1;
+  34   3      r4=1;
+  35   3      if(c1==0)
+  36   3      {
+  37   4      P3='1';
+  38   4      lcd_data();
+  39   4      } 
+  40   3      r1=1;
+  41   3      r2=0;
+  42   3      r3=1;
+  43   3      r4=1;
+  44   3      if(c1==0)
+  45   3      {
+  46   4      P3='4';
+  47   4      lcd_data();
+  48   4      } 
+  49   3      r1=1;
+  50   3      r2=1;
+  51   3      r3=0;
+  52   3      r4=1;
+  53   3      if(c1==0)
+  54   3      {
+  55   4      P3='7';
+C51 COMPILER V9.50a   KEYPAD1                                                              01/06/2016 12:13:47 PAGE 2   
+
+  56   4      lcd_data();
+  57   4      } 
+  58   3      r1=1;
+  59   3      r2=1;
+  60   3      r3=1;
+  61   3      r4=0;
+  62   3      if(c1==0)
+  63   3      {
+  64   4      P3='*';
+  65   4      lcd_data();
+  66   4      } 
+  67   3      r1=0;
+  68   3      r2=0;
+  69   3      r3=0;
+  70   3      r4=0;
+  71   3      }
+  72   2      if(c3==0)
+  73   2      {
+  74   3      delay(100);
+  75   3      r1=0;
+  76   3      r2=1;
+  77   3      r3=1;
+  78   3      r4=1;
+  79   3      if(c3==0)
+  80   3      {
+  81   4      P3='3';
+  82   4      lcd_data();
+  83   4      } 
+  84   3      r1=1;
+  85   3      r2=0;
+  86   3      r3=1;
+  87   3      r4=1;
+  88   3      if(c3==0)
+  89   3      {
+  90   4      P3='6';
+  91   4      lcd_data();
+  92   4      } 
+  93   3      r1=1;
+  94   3      r2=1;
+  95   3      r3=0;
+  96   3      r4=1;
+  97   3      if(c3==0)
+  98   3      {
+  99   4      P3='9';
+ 100   4      lcd_data();
+ 101   4      } 
+ 102   3      r1=1;
+ 103   3      r2=1;
+ 104   3      r3=1;
+ 105   3      r4=0;
+ 106   3      if(c3==0)
+ 107   3      {
+ 108   4      P3='#';
+ 109   4      lcd_data();
+ 110   4      } 
+ 111   3      r1=0;
+ 112   3      r2=0;
+ 113   3      r3=0;
+ 114   3      r4=0;
+ 115   3      }
+ 116   2      if(c2==0)
+ 117   2      {
+C51 COMPILER V9.50a   KEYPAD1                                                              01/06/2016 12:13:47 PAGE 3   
+
+ 118   3      delay(100);
+ 119   3      r1=0;
+ 120   3      r2=1;
+ 121   3      r3=1;
+ 122   3      r4=1;
+ 123   3      if(c2==0)
+ 124   3      {
+ 125   4      P3='2';
+ 126   4      lcd_data();
+ 127   4      } 
+ 128   3      r1=1;
+ 129   3      r2=0;
+ 130   3      r3=1;
+ 131   3      r4=1;
+ 132   3      if(c2==0)
+ 133   3      {
+ 134   4      P3='5';
+ 135   4      lcd_data();
+ 136   4      } 
+ 137   3      r1=1;
+ 138   3      r2=1;
+ 139   3      r3=0;
+ 140   3      r4=1;
+ 141   3      if(c2==0)
+ 142   3      {
+ 143   4      P3='8';
+ 144   4      lcd_data();
+ 145   4      } 
+ 146   3      r1=1;
+ 147   3      r2=1;
+ 148   3      r3=1;
+ 149   3      r4=0;
+ 150   3      if(c2==0)
+ 151   3      {
+ 152   4      P3='0';
+ 153   4      lcd_data();
+ 154   4      } 
+ 155   3      r1=0;
+ 156   3      r2=0;
+ 157   3      r3=0;
+ 158   3      r4=0;
+ 159   3      }
+ 160   2      }
+ 161   1      }
+ 162          void lcd_data(void)
+ 163          {
+ 164   1        rs=1;
+ 165   1        rw=0;
+ 166   1        en=1;
+ 167   1        delay(10);
+ 168   1        en=0;
+ 169   1      }
+ 170          void lcd_cmd(void)
+ 171          {
+ 172   1        rs=0;
+ 173   1        rw=0;
+ 174   1        en=1;
+ 175   1        delay(10);
+ 176   1        en=0;
+ 177   1      }
+ 178          void delay(unsigned int temp)
+ 179          {
+C51 COMPILER V9.50a   KEYPAD1                                                              01/06/2016 12:13:47 PAGE 4   
+
+ 180   1        int i,j;
+ 181   1        for(i=0;i<temp;i++)
+ 182   1        for(j=0;j<120;j++);
+ 183   1      } 
+
+
+MODULE INFORMATION:   STATIC OVERLAYABLE
+   CODE SIZE        =    346    ----
+   CONSTANT SIZE    =   ----    ----
+   XDATA SIZE       =   ----    ----
+   PDATA SIZE       =   ----    ----
+   DATA SIZE        =   ----    ----
+   IDATA SIZE       =   ----    ----
+   BIT SIZE         =   ----    ----
+END OF MODULE INFORMATION.
+
+
+C51 COMPILATION COMPLETE.  0 WARNING(S),  0 ERROR(S)

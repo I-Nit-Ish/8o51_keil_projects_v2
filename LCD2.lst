@@ -1,0 +1,81 @@
+C51 COMPILER V9.50a   LCD2                                                                 01/05/2016 13:14:38 PAGE 1   
+
+
+C51 COMPILER V9.50a, COMPILATION OF MODULE LCD2
+OBJECT MODULE PLACED IN .\LCD1\LCD2.obj
+COMPILER INVOKED BY: C:\Keil\C51\BIN\C51.EXE LCD1\LCD2.c BROWSE DEBUG OBJECTEXTEND PRINT(.\LCD2.lst) TABS(2) OBJECT(.\LC
+                    -D1\LCD2.obj)
+
+line level    source
+
+   1          #include<REG51.H>
+   2          sbit rs=P2^5;
+   3          sbit rw=P2^6;
+   4          sbit en=P2^7;
+   5          void delay(unsigned int temp);
+   6          void lcd_cmd(void);
+   7          void lcd_data(void);
+   8          unsigned char name[]="google";
+   9          void main(void)
+  10          { 
+  11   1        int i;
+  12   1        P2=0x00;
+  13   1        P3=0x00;
+  14   1        while(1)
+  15   1        {
+  16   2        //======
+  17   2        P3=0x38;
+  18   2        lcd_cmd();
+  19   2        //======
+  20   2        P3=0x0e;
+  21   2        lcd_cmd();
+  22   2        //======
+  23   2        P3=0x87;
+  24   2        lcd_cmd();
+  25   2        //======
+  26   2          while(name[i]!='\0')
+  27   2          {
+  28   3        P3=name[i];
+  29   3        lcd_data();
+  30   3            i++;
+  31   3          }
+  32   2      }
+  33   1      }
+  34          void lcd_data(void)
+  35          {
+  36   1        rs=1;
+  37   1        rw=0;
+  38   1        en=1;
+  39   1        delay(10);
+  40   1        en=0;
+  41   1      }
+  42          void lcd_cmd(void)
+  43          {
+  44   1        rs=0;
+  45   1        rw=0;
+  46   1        en=1;
+  47   1        delay(10);
+  48   1        en=0;
+  49   1      }
+  50          void delay(unsigned int temp)
+  51          {
+  52   1        int i,j;
+  53   1        for(i=0;i<temp;i++)
+  54   1        for(j=0;j<120;j++);
+C51 COMPILER V9.50a   LCD2                                                                 01/05/2016 13:14:38 PAGE 2   
+
+  55   1      } 
+
+
+MODULE INFORMATION:   STATIC OVERLAYABLE
+   CODE SIZE        =    103    ----
+   CONSTANT SIZE    =   ----    ----
+   XDATA SIZE       =   ----    ----
+   PDATA SIZE       =   ----    ----
+   DATA SIZE        =      7       2
+   IDATA SIZE       =   ----    ----
+   BIT SIZE         =   ----    ----
+END OF MODULE INFORMATION.
+
+
+C51 COMPILATION COMPLETE.  0 WARNING(S),  0 ERROR(S)

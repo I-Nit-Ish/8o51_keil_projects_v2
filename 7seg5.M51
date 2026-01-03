@@ -1,0 +1,102 @@
+BL51 BANKED LINKER/LOCATER V6.22                                                        12/31/2015  12:19:39  PAGE 1
+
+
+BL51 BANKED LINKER/LOCATER V6.22, INVOKED BY:
+C:\KEIL\C51\BIN\BL51.EXE led11.obj TO 7seg5
+
+
+MEMORY MODEL: SMALL
+
+
+INPUT MODULES INCLUDED:
+  led11.obj (LED11)
+  C:\KEIL\C51\LIB\C51S.LIB (?C_STARTUP)
+  C:\KEIL\C51\LIB\C51S.LIB (?C?UIDIV)
+
+
+LINK MAP OF MODULE:  7seg5 (LED11)
+
+
+            TYPE    BASE      LENGTH    RELOCATION   SEGMENT NAME
+            -----------------------------------------------------
+
+            * * * * * * *   D A T A   M E M O R Y   * * * * * * *
+            REG     0000H     0008H     ABSOLUTE     "REG BANK 0"
+            DATA    0008H     0006H     UNIT         ?DT?LED11
+            IDATA   000EH     0001H     UNIT         ?STACK
+
+            * * * * * * *   C O D E   M E M O R Y   * * * * * * *
+            CODE    0000H     0003H     ABSOLUTE     
+                    0003H     07FDH                  *** GAP ***
+            CODE    0800H     0067H     UNIT         ?PR?MAIN?LED11
+            CODE    0867H     0055H     UNIT         ?C?LIB_CODE
+            CODE    08BCH     000CH     UNIT         ?C_C51STARTUP
+            CODE    08C8H     000BH     UNIT         ?PR?_DELAY?LED11
+
+
+
+OVERLAY MAP OF MODULE:   7seg5 (LED11)
+
+
+SEGMENT
+  +--> CALLED SEGMENT
+---------------------
+?C_C51STARTUP
+  +--> ?PR?MAIN?LED11
+
+?PR?MAIN?LED11
+  +--> ?PR?_DELAY?LED11
+
+
+
+SYMBOL TABLE OF MODULE:  7seg5 (LED11)
+
+  VALUE           TYPE          NAME
+  ----------------------------------
+
+  -------         MODULE        LED11
+  C:0000H         SYMBOL        _ICE_DUMMY_
+  D:00A0H         PUBLIC        P2
+  C:08C8H         PUBLIC        _delay
+  C:0800H         PUBLIC        main
+BL51 BANKED LINKER/LOCATER V6.22                                                      12/31/2015  12:19:39  PAGE 2
+
+
+  D:0008H         PUBLIC        i
+  D:000AH         PUBLIC        j
+  D:000CH         PUBLIC        z
+  -------         PROC          MAIN
+  C:0800H         LINE#         5
+  C:0800H         LINE#         6
+  C:0800H         LINE#         7
+  C:0800H         LINE#         8
+  C:0800H         LINE#         9
+  C:0805H         LINE#         10
+  C:0815H         LINE#         11
+  C:0815H         LINE#         12
+  C:082FH         LINE#         13
+  C:082FH         LINE#         14
+  C:0835H         LINE#         15
+  C:083CH         LINE#         16
+  C:0849H         LINE#         17
+  C:085AH         LINE#         18
+  -------         ENDPROC       MAIN
+  -------         PROC          _DELAY
+  D:0006H         SYMBOL        counter
+  C:08C8H         LINE#         21
+  C:08C8H         LINE#         22
+  C:08C8H         LINE#         23
+  C:08D2H         LINE#         24
+  -------         ENDPROC       _DELAY
+  -------         ENDMOD        LED11
+
+  -------         MODULE        ?C?UIDIV
+  C:0867H         PUBLIC        ?C?UIDIV
+  -------         ENDMOD        ?C?UIDIV
+
+******************************************************************************
+* RESTRICTED VERSION WITH 0800H BYTE CODE SIZE LIMIT; USED: 0072H BYTE ( 5%) *
+******************************************************************************
+
+Program Size: data=15.0 xdata=0 code=214
+LINK/LOCATE RUN COMPLETE.  0 WARNING(S),  0 ERROR(S)

@@ -1,0 +1,35 @@
+Build target 'Target 1'
+linking...
+Program Size: data=9.0 xdata=0 code=150
+creating hex file from "led3"...
+"led3" - 0 Error(s), 0 Warning(s).
+Build target 'Target 1'
+Target has no object modules
+Target not created
+Build target 'Target 1'
+Target has no object modules
+Target not created
+Build target 'Target 1'
+Target has no object modules
+Target not created
+Rebuild target 'Target 1'
+Target has no object modules
+Target not created
+Rebuild target 'Target 1'
+Target has no object modules
+Target not created
+compiling led4.c...
+led4.c - 0 Error(s), 0 Warning(s).
+Build target 'Target 1'
+linking...
+Program Size: data=9.0 xdata=0 code=231
+creating hex file from "led3"...
+"led3" - 0 Error(s), 0 Warning(s).
+Rebuild target 'Target 1'
+compiling led4.c...
+linking...
+Program Size: data=9.0 xdata=0 code=231
+creating hex file from "led3"...
+"led3" - 0 Error(s), 0 Warning(s).
+compiling led4.c...
+led4.c - 0 Error(s), 0 Warning(s).

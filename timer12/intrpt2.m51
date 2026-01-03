@@ -1,0 +1,136 @@
+BL51 BANKED LINKER/LOCATER V6.22                                                        01/09/2016  12:29:45  PAGE 1
+
+
+BL51 BANKED LINKER/LOCATER V6.22, INVOKED BY:
+C:\KEIL\C51\BIN\BL51.EXE ..\intrpt2.obj TO ..\intrpt2 PRINT (.\intrpt2.m51)
+
+
+MEMORY MODEL: SMALL
+
+
+INPUT MODULES INCLUDED:
+  ..\intrpt2.obj (INTRPT2)
+  C:\KEIL\C51\LIB\C51S.LIB (?C_STARTUP)
+  C:\KEIL\C51\LIB\C51S.LIB (?C_INIT)
+
+
+LINK MAP OF MODULE:  ..\intrpt2 (INTRPT2)
+
+
+            TYPE    BASE      LENGTH    RELOCATION   SEGMENT NAME
+            -----------------------------------------------------
+
+            * * * * * * *   D A T A   M E M O R Y   * * * * * * *
+            REG     0000H     0008H     ABSOLUTE     "REG BANK 0"
+            DATA    0008H     000CH     UNIT         ?DT?INTRPT2
+            IDATA   0014H     0001H     UNIT         ?STACK
+
+            * * * * * * *   C O D E   M E M O R Y   * * * * * * *
+            CODE    0000H     0003H     ABSOLUTE     
+            CODE    0003H     0003H     ABSOLUTE     
+                    0006H     0005H                  *** GAP ***
+            CODE    000BH     0003H     ABSOLUTE     
+                    000EH     0015H                  *** GAP ***
+            CODE    0023H     0003H     ABSOLUTE     
+                    0026H     07DAH                  *** GAP ***
+            CODE    0800H     008CH     UNIT         ?C_C51STARTUP
+            CODE    088CH     0030H     UNIT         ?PR?NAME?INTRPT2
+            CODE    08BCH     001EH     UNIT         ?PR?MAIN?INTRPT2
+            CODE    08DAH     000DH     UNIT         ?C_INITSEG
+            CODE    08E7H     0003H     UNIT         ?PR?TIMER?INTRPT2
+            CODE    08EAH     0003H     UNIT         ?PR?EXT?INTRPT2
+
+
+
+OVERLAY MAP OF MODULE:   ..\intrpt2 (INTRPT2)
+
+
+SEGMENT
+  +--> CALLED SEGMENT
+---------------------
+?C_C51STARTUP
+  +--> ?PR?MAIN?INTRPT2
+  +--> ?C_INITSEG
+
+
+
+SYMBOL TABLE OF MODULE:  ..\intrpt2 (INTRPT2)
+
+  VALUE           TYPE          NAME
+  ----------------------------------
+
+BL51 BANKED LINKER/LOCATER V6.22                                                      01/09/2016  12:29:45  PAGE 2
+
+
+  -------         MODULE        INTRPT2
+  C:0000H         SYMBOL        _ICE_DUMMY_
+  D:00A0H         PUBLIC        P2
+  D:00B0H         PUBLIC        P3
+  D:00A8H         PUBLIC        IE
+  B:0098H.1       PUBLIC        TI
+  C:088CH         PUBLIC        name
+  C:08E7H         PUBLIC        timer
+  C:08BCH         PUBLIC        main
+  D:0008H         PUBLIC        strng
+  D:0099H         PUBLIC        SBUF
+  D:0098H         PUBLIC        SCON
+  D:0089H         PUBLIC        TMOD
+  B:00A0H.0       PUBLIC        led
+  D:008CH         PUBLIC        TH0
+  B:0088H.0       PUBLIC        IT0
+  C:08EAH         PUBLIC        ext
+  B:0088H.4       PUBLIC        TR0
+  B:0088H.6       PUBLIC        TR1
+  D:0012H         PUBLIC        i
+  B:00A0H.2       PUBLIC        led2
+  -------         PROC          NAME
+  C:088CH         LINE#         7
+  C:0897H         LINE#         9
+  C:089FH         LINE#         10
+  C:089FH         LINE#         12
+  C:08A1H         LINE#         13
+  C:08A9H         LINE#         14
+  C:08ABH         LINE#         15
+  C:08ADH         LINE#         17
+  C:08ADH         LINE#         18
+  C:08B3H         LINE#         19
+  C:08B3H         LINE#         20
+  -------         ENDPROC       NAME
+  -------         PROC          TIMER
+  C:08E7H         LINE#         21
+  C:08E7H         LINE#         23
+  C:08E9H         LINE#         24
+  -------         ENDPROC       TIMER
+  -------         PROC          EXT
+  C:08EAH         LINE#         25
+  C:08EAH         LINE#         27
+  C:08ECH         LINE#         28
+  -------         ENDPROC       EXT
+  -------         PROC          MAIN
+  C:08BCH         LINE#         29
+  C:08BCH         LINE#         30
+  C:08BCH         LINE#         31
+  C:08BEH         LINE#         32
+  C:08C3H         LINE#         33
+  C:08C6H         LINE#         34
+  C:08C9H         LINE#         35
+  C:08CBH         LINE#         36
+  C:08CDH         LINE#         37
+  C:08D0H         LINE#         38
+  C:08D2H         LINE#         39
+  C:08D4H         LINE#         40
+BL51 BANKED LINKER/LOCATER V6.22                                                      01/09/2016  12:29:45  PAGE 3
+
+
+  C:08D6H         LINE#         41
+  C:08D8H         LINE#         42
+  C:08D8H         LINE#         43
+  -------         ENDPROC       MAIN
+  -------         ENDMOD        INTRPT2
+
+******************************************************************************
+* RESTRICTED VERSION WITH 0800H BYTE CODE SIZE LIMIT; USED: 0069H BYTE ( 5%) *
+******************************************************************************
+
+Program Size: data=21.0 xdata=0 code=249
+LINK/LOCATE RUN COMPLETE.  0 WARNING(S),  0 ERROR(S)

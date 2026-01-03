@@ -1,0 +1,3 @@
+"..\intrpt2.obj" 
+TO "..\intrpt2" 
+PRINT(".\intrpt2.m51")

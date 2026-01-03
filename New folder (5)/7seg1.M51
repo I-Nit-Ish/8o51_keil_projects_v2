@@ -1,0 +1,174 @@
+BL51 BANKED LINKER/LOCATER V6.22                                                        12/29/2015  15:30:18  PAGE 1
+
+
+BL51 BANKED LINKER/LOCATER V6.22, INVOKED BY:
+C:\KEIL\C51\BIN\BL51.EXE led12.obj, led11.obj TO led12
+
+
+MEMORY MODEL: SMALL
+
+
+INPUT MODULES INCLUDED:
+  led12.obj (LED12)
+  led11.obj (LED11)
+  C:\KEIL\C51\LIB\C51S.LIB (?C_STARTUP)
+  C:\KEIL\C51\LIB\C51S.LIB (?C?UIDIV)
+
+
+LINK MAP OF MODULE:  led12 (LED12)
+
+
+            TYPE    BASE      LENGTH    RELOCATION   SEGMENT NAME
+            -----------------------------------------------------
+
+            * * * * * * *   D A T A   M E M O R Y   * * * * * * *
+            REG     0000H     0008H     ABSOLUTE     "REG BANK 0"
+            DATA    0008H     0006H     UNIT         ?DT?LED11
+            IDATA   000EH     0001H     UNIT         ?STACK
+
+            * * * * * * *   C O D E   M E M O R Y   * * * * * * *
+            CODE    0000H     0003H     ABSOLUTE     
+                    0003H     07FDH                  *** GAP ***
+            CODE    0800H     0067H     UNIT         ?PR?MAIN?LED11
+            CODE    0867H     0055H     UNIT         ?C?LIB_CODE
+            CODE    08BCH     003BH     UNIT         ?PR?MAIN?LED12
+            CODE    08F7H     0024H     UNIT         ?PR?_DELAY?LED12
+            CODE    091BH     000CH     UNIT         ?C_C51STARTUP
+            CODE    0927H     000BH     UNIT         ?PR?_DELAY?LED11
+
+
+
+OVERLAY MAP OF MODULE:   led12 (LED12)
+
+
+SEGMENT
+  +--> CALLED SEGMENT
+---------------------
+?C_C51STARTUP
+  +--> ?PR?MAIN?LED12
+
+?PR?MAIN?LED12
+  +--> ?PR?_DELAY?LED12
+
+
+
+IGNORED SYMBOLS:
+   MAIN
+   _DELAY
+
+
+
+SYMBOL TABLE OF MODULE:  led12 (LED12)
+BL51 BANKED LINKER/LOCATER V6.22                                                      12/29/2015  15:30:18  PAGE 2
+
+
+
+  VALUE           TYPE          NAME
+  ----------------------------------
+
+  -------         MODULE        LED12
+  C:0000H         SYMBOL        _ICE_DUMMY_
+  D:00A0H         PUBLIC        P2
+  C:08FBH         PUBLIC        _delay
+  C:08BCH         PUBLIC        main
+  -------         PROC          MAIN
+  C:08BCH         LINE#         3
+  C:08BCH         LINE#         4
+  C:08BCH         LINE#         5
+  C:08BFH         LINE#         6
+  C:08BFH         LINE#         7
+  C:08BFH         LINE#         8
+  C:08C2H         LINE#         9
+  C:08C5H         LINE#         10
+  C:08C8H         LINE#         11
+  C:08CBH         LINE#         12
+  C:08CEH         LINE#         13
+  C:08D1H         LINE#         14
+  C:08D4H         LINE#         15
+  C:08D7H         LINE#         16
+  C:08DAH         LINE#         17
+  C:08DDH         LINE#         18
+  C:08E0H         LINE#         19
+  C:08E3H         LINE#         20
+  C:08E6H         LINE#         21
+  C:08E9H         LINE#         22
+  C:08ECH         LINE#         23
+  C:08EFH         LINE#         24
+  C:08F2H         LINE#         25
+  C:08F5H         LINE#         26
+  -------         ENDPROC       MAIN
+  C:08F7H         SYMBOL        L?0014
+  -------         PROC          L?0013
+  -------         ENDPROC       L?0013
+  C:08F7H         SYMBOL        L?0014
+  -------         PROC          _DELAY
+  D:0006H         SYMBOL        j
+  -------         DO            
+  D:0004H         SYMBOL        i
+  D:0002H         SYMBOL        k
+  -------         ENDDO         
+  C:08FBH         LINE#         28
+  C:08FBH         LINE#         29
+  C:08FBH         LINE#         31
+  C:0905H         LINE#         32
+  C:091AH         LINE#         33
+  -------         ENDPROC       _DELAY
+  -------         ENDMOD        LED12
+
+  -------         MODULE        LED11
+  C:0000H         SYMBOL        _ICE_DUMMY_
+  D:00A0H         PUBLIC        P2
+  C:0927H         PUBLIC        _delay
+BL51 BANKED LINKER/LOCATER V6.22                                                      12/29/2015  15:30:18  PAGE 3
+
+
+  C:0800H         PUBLIC        main
+  D:0008H         PUBLIC        i
+  D:000AH         PUBLIC        j
+  D:000CH         PUBLIC        z
+  -------         PROC          MAIN
+  C:0800H         LINE#         6
+  C:0800H         LINE#         7
+  C:0800H         LINE#         8
+  C:0800H         LINE#         9
+  C:0800H         LINE#         10
+  C:0805H         LINE#         11
+  C:0815H         LINE#         12
+  C:0815H         LINE#         13
+  C:082FH         LINE#         14
+  C:082FH         LINE#         15
+  C:0835H         LINE#         16
+  C:083CH         LINE#         17
+  C:0849H         LINE#         18
+  C:085AH         LINE#         19
+  -------         ENDPROC       MAIN
+  -------         PROC          _DELAY
+  D:0006H         SYMBOL        counter
+  C:0927H         LINE#         22
+  C:0927H         LINE#         23
+  C:0927H         LINE#         24
+  C:0931H         LINE#         25
+  -------         ENDPROC       _DELAY
+  -------         ENDMOD        LED11
+
+  -------         MODULE        ?C?UIDIV
+  C:0867H         PUBLIC        ?C?UIDIV
+  -------         ENDMOD        ?C?UIDIV
+
+*** ERROR L104: MULTIPLE PUBLIC DEFINITIONS
+    SYMBOL:  _DELAY
+    MODULE:  led11.obj (LED11)
+
+*** ERROR L104: MULTIPLE PUBLIC DEFINITIONS
+    SYMBOL:  MAIN
+    MODULE:  led11.obj (LED11)
+
+*** WARNING L16: UNCALLED SEGMENT, IGNORED FOR OVERLAY PROCESS
+    SEGMENT: ?PR?MAIN?LED11
+
+******************************************************************************
+* RESTRICTED VERSION WITH 0800H BYTE CODE SIZE LIMIT; USED: 00D1H BYTE (10%) *
+******************************************************************************
+
+Program Size: data=15.0 xdata=0 code=309
+LINK/LOCATE RUN COMPLETE.  1 WARNING(S),  2 ERROR(S)
